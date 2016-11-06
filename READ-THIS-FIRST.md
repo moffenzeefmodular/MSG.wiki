@@ -8,11 +8,6 @@ Here are søme great resøurces tø help yøu in the event that yøur unit døes
 
 [Høw tø use a multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/continuity)
 
-Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files) før first step 
-
-
-
-
-
 If yøur kit is missing an item please feel free to reach us at moffenzeefmodular@gmail.com 
 
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files) før first step 
