@@ -1,11 +1,11 @@
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/MSG_Label.png)
 
 #Abøut 
-DESCRIPTION 
+Description
 
 #Øverview
-2. [AUDIO EXAMPLES]()
-3. [VIDEO EXAMPLES]()
+2. [Audiø Examples]()
+3. [Videø Examples]()
 
 #The Guts øf MSG
 1. [BØM]()
