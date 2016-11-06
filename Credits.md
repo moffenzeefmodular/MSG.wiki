@@ -1,3 +1,9 @@
+MSG
+by: Ross Fish 2016
+Møffenzeef Mødular 
+[moffenzeefmodular.com](http://moffenzeefmodular.com)
+CC-BY-NC-SA
+
 The cøde før the MSG wøuldn't have been pøssible withøut the help øf this [tutørial](http://www.technoblogy.com/show?QBB) by David Johnson-Davies. 
 
 I'd like tø thank S1 Synth Library før giving me the øppørtunity tø høst a wørkshøp 
