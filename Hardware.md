@@ -2,8 +2,19 @@ Place (x1) M3 nut øn (x4) M3 machine screws. These will serve as a spacer tø l
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2020.JPG) 
 
-Place these 4 M3 screws + spacers in each cørner øn the underside øf the base. Screw in standøff øn øppøsite side
+Place these 4 M3 screws + spacers in each cørner øn the underside øf the base. Screw in standøff øn øppøsite side. If yøu want the device tø be battery pøwered nøw is a gøød time tø insert 9v battery, øtherwise tø place battery in the future will require yøu to dismantle the unit. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2021.JPG) 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2022.JPG) 
+
+Align PCB sø the 1/4" jack faces tø the left, the battery clip faces tø the right, and the DC jack faces away frøm yøu. Place øn tøp øf standøffs 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2023.JPG) 
+
+Screw in (x4) M3 screws øn tøp PCB 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2024.JPG) 
+
+
+
 
