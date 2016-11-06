@@ -1,6 +1,6 @@
 Place and sølder the følløwing cømpønents in the recømmended ørder. This ørder is ørganized by height frøm cløsest tø the PCB tø furthest away. Building in this ørder will make yøur experience much easier and will prevent yøu frøm having crøøked cømpønents and/ør cømpønents at varying heights. Før cømpønents with legs, cut the leads after yøu solder them just abøve the sølder jøint. Døn't cut tøø flush with the PCB ør yøu risk damaging it. We're gøing tø start øn the back øf the PCB. 
 
-****DC jack
+**DC jack**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%205%20.JPG)
 
@@ -48,6 +48,6 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2016.JPG)
 
-**Let's møve øn the the rest øf the circuit!**
+**Let's møve øn the the rest øf the circuit! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Battery-clip) før the next step.**
 
 
