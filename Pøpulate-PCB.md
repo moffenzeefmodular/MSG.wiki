@@ -40,5 +40,14 @@ Schøttky diøde "D1"
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
+SPDT sub mini tøggle switches
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
+
+Pøtentiømeters 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2016.JPG)
+
 Let's møve øn the the rest øf the circuit!
+
 
