@@ -21,3 +21,5 @@ The -i parameter tells xxd to output the data in C include format, and the -s pa
     unsigned int quack_wav_len = 1467;
 
 It also gives you a variable containing the length of the data, which we will use to detect the end of the audio.
+
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Placing-audi%C3%B8-files-int%C3%B8-c%C3%B8de) for the next step. 
