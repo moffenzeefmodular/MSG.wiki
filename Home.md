@@ -12,7 +12,7 @@ Description
 #The Guts øf MSG
 1. [BØM](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_BOM_11.5.16.pdf)
 2. [Schematic](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_Schematic_11.5.16.jpg)
-3. [Source Code](https://github.com/moffenzeefmodular/MSG/blob/master/Code/MSG_Granular.ino)
+3. [Source Code](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
 
 #Assembly Instructiøns 
 1. [READ THIS FIRST](https://github.com/moffenzeefmodular/MSG/wiki/READ-THIS-FIRST)
