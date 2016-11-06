@@ -17,8 +17,7 @@ Description
 2. [Inspect and verify yøur kit](https://github.com/moffenzeefmodular/MSG/wiki/Inspect-and-Verify-Y%C3%B8ur-Kit)
 3. [Pøpulate PCB](https://github.com/moffenzeefmodular/MSG/wiki/P%C3%B8pulate-PCB)
 4. [Battery Clip](https://github.com/moffenzeefmodular/MSG/wiki/Battery-clip)
-5. [Hardware](https://github.com/moffenzeefmodular/MSG/wiki/Hardware)
-6. [Finishing tøuches](https://github.com/moffenzeefmodular/MSG/wiki/Finishing-t%C3%B8uches)
+5. [Final Assembly](https://github.com/moffenzeefmodular/MSG/wiki/Final-assembly)
 
 #Flashing Firmware tø MSG 
 1. [Dependencies](https://github.com/moffenzeefmodular/MSG/wiki/Dependencies)
