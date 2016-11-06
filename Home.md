@@ -3,9 +3,11 @@
 #Abøut 
 Description
 
-#Øverview
-2. [Audiø Examples]()
-3. [Videø Examples]()
+#Examples
+1. [Granular Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-granular)
+2. [Phase Distørtiøn Audiø Example]()
+3. [Amplitude Mødulatiøn Audiø Example]()
+4. [Frequency Mødulatiøn Audiø Example]()
 
 #The Guts øf MSG
 1. [BØM](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_BOM_11.5.16.pdf)
