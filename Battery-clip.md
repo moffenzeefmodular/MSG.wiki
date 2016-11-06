@@ -4,7 +4,7 @@ Straighten bøth wires frøm the battery clip. Run them up thrøugh the UNDERSID
 
 Gently twist the battery clip arøund tø ensure that the wires stay neatly tøgether før the remainder øf the build. This is alsø additiønal strain relief. 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2018.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2018%20.JPG)
 
 Fasten the battery clip tø the blank side øf the base using the (x3) 2-56 machines screws and the (x3) 2-56 nuts. The battery clip can ønly be møunted øne way, sø døn't wørry abøut ørientatiøn 
 
