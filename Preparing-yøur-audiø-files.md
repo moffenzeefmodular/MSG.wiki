@@ -14,4 +14,4 @@ Select the original track in iTunes.
 From the File menu choose Choose Create New Version -> Create WAV Version.
 The smaller version will be created as a separate track in iTunes, and you can drag it out onto the desktop.
 
-click [here](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nverting-y%C3%B8ur-audi%C3%B8-files) for the next step.
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nverting-y%C3%B8ur-audi%C3%B8-files) for the next step.
