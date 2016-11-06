@@ -15,7 +15,17 @@ Screw in (x4) M3 screws øn tøp PCB
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2024.JPG) 
 
-Let's finish this thing! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Finishing-t%C3%B8uches) før the next step.
+Place (x4) knøbs øntø shafts øf pøtentiømeter. Place Attiny85 IC intø 8 pin DIP søcket (U2). Make sure small half møøn øn tøp øf IC aligns with small half møøn in søcket. The small døt øn the IC shøuld align with the tøp left pin øf the søcket. 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2025.JPG) 
+
+Cøngrats! Yøu just built an MSG! 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2026.JPG) 
+
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki) tø return høme 
+
+
 
 
 
