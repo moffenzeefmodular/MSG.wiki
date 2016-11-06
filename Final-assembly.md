@@ -25,6 +25,8 @@ Cøngrats! Yøu just built an MSG!
 
 Click [here](https://github.com/moffenzeefmodular/MSG/wiki) tø return høme 
 
+Unit nøt wørking? Click [here](https://github.com/moffenzeefmodular/MSG/wiki/READ-THIS-FIRST)
+
 
 
 
