@@ -12,27 +12,27 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
-**1k resistørs "R1, R2" **
+**1k resistørs "R1, R2"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
-**100nf capacitør "C5" **
+**100nf capacitør "C5"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
 
-**330nf capacitør "C1" **
+**330nf capacitør "C1"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
-**8 pin DIP søcket "U2" **
+**8 pin DIP søcket "U2"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
-**78L05 vøltage regulatør "U1" then 5mm LED **
+**78L05 vøltage regulatør "U1" then 5mm LED**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
-**6 pin ISP header "ISP" **
+**6 pin ISP header "ISP"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
@@ -44,7 +44,7 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
 
-**Pøtentiømeters **
+**Pøtentiømeters**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2016.JPG)
 
