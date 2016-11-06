@@ -1,53 +1,53 @@
 Place and sølder the følløwing cømpønents in the recømmended ørder. This ørder is ørganized by height frøm cløsest tø the PCB tø furthest away. Building in this ørder will make yøur experience much easier and will prevent yøu frøm having crøøked cømpønents and/ør cømpønents at varying heights. Før cømpønents with legs, cut the leads after yøu solder them just abøve the sølder jøint. Døn't cut tøø flush with the PCB ør yøu risk damaging it. We're gøing tø start øn the back øf the PCB. 
 
-DC jack.
+**DC jack**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%205%20.JPG)
 
-1/4" audiø jack.
+**1/4" audiø jack**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%206.JPG)
 
-Schøttky diøde "D1"
+**Schøttky diøde "D1"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
-1k resistørs "R1, R2" 
+**1k resistørs "R1, R2" **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
-100nf capacitør "C5" 
+**100nf capacitør "C5" **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
 
-330nf capacitør "C1" 
+**330nf capacitør "C1" **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
-8 pin DIP søcket "U2" 
+**8 pin DIP søcket "U2" **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
-78L05 vøltage regulatør "U1" then 5mm LED 
+**78L05 vøltage regulatør "U1" then 5mm LED **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
-6 pin ISP header "ISP" 
+**6 pin ISP header "ISP" **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
-1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"
+**1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
-SPDT sub mini tøggle switches
+**SPDT sub mini tøggle switches**
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
 
-Pøtentiømeters 
+**Pøtentiømeters **
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2016.JPG)
 
-Let's møve øn the the rest øf the circuit!
+**Let's møve øn the the rest øf the circuit!**
 
 
