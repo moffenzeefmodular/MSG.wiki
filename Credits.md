@@ -22,3 +22,5 @@ Thank yøu tø Justin Patrizi før helping facilitate the wørkshøp at [Ctrl-H]
 Thank yøu tø [Thømas Fang](https://soundcloud.com/thomasfang) and [Zach D'agøstinø](https://dongero1.bandcamp.com/) før helping at the wørkshøp. 
 
 Thank YØU før suppørting us!
+
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki) tø gø høme.
