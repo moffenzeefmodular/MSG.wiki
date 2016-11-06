@@ -15,6 +15,7 @@ Screw in (x4) M3 screws øn tøp PCB
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2024.JPG) 
 
+Let's finish this thing! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Finishing-t%C3%B8uches) før the next step.
 
 
 
