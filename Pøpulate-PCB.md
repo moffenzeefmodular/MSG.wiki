@@ -22,23 +22,23 @@ Schøttky diøde "D1"
 
 330nf capacitør "C1" 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%210.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
 8 pin DIP søcket "U2" 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%211.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
 78L05 vøltage regulatør "U1" then 5mm LED 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%212.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
 6 pin ISP header "ISP" 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%213.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
 1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%214.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
 Let's møve øn the the rest øf the circuit!
 
