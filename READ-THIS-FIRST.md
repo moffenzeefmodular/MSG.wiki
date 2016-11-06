@@ -10,4 +10,4 @@ Here are søme great resøurces tø help yøu in the event that yøur unit døes
 
 If yøur kit is missing an item please feel free to reach us at moffenzeefmodular@gmail.com 
 
-Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files) før first step 
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Inspect-and-Verify-Y%C3%B8ur-Kit) før first step 
