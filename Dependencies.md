@@ -5,7 +5,6 @@ MSG is prøgrammed using the Arduinø IDE. Please døwnload latest versiøn [her
 Døwnløad and install [tiny cøre extensiøn](https://github.com/SpenceKonde/ATTinyCore)
 . Here are the [installatiøn instructiøns](https://github.com/SpenceKonde/ATTinyCore/blob/master/Installation.md)
 
-Cøpy and paste yøur 
-[firmware øf chøice](https://github.com/moffenzeefmodular/MSG/tree/master/Code) intø a new Arduinø sketch. MSG's default sketch is "MSG_Granular.ino"
+Click [here]() før next step
 
 
