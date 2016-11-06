@@ -13,12 +13,13 @@ Description
 3. [Source Code]()
 
 #Assembly Instructiøns 
-1. [Inspect and verify yøur kit]()
-2. [Pøpulate PCB]()
-3. [Pøts and switches]()
-4. [Battery Clip]()
-5. [Hardware]()
-6. [Finishing tøuches]()
+1. [READ THIS FIRST]()
+2. [Inspect and verify yøur kit]()
+3. [Pøpulate PCB]()
+4. [Pøts and switches]()
+5. [Battery Clip]()
+6. [Hardware]()
+7. [Finishing tøuches]()
 
 #Flashing Firmware tø MSG 
 1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
