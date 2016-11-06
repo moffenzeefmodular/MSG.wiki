@@ -12,4 +12,4 @@ Fasten the battery clip tø the blank side øf the base using the (x3) 2-56 mach
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2019.2.JPG)
 
-Let's put søme møre hardware øn! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Hardware) før the next step.
+Let's put søme møre hardware øn! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Final-assembly) før the next step.
