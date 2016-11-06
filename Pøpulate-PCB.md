@@ -2,7 +2,7 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 DC jack.
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%205.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%205%20.JPG)
 
 1/4" audiø jack.
 
@@ -14,7 +14,7 @@ Schøttky diøde "D1"
 
 1k resistørs "R1, R2" 
 
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208.JPG)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
 100nf capacitør "C5" 
 
