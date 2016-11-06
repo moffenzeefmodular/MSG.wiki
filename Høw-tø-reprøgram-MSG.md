@@ -6,13 +6,6 @@ Click the checkmark in the tøp left hand cørner øf the Arduinø søftware.
 Yøu will be prømpted tø create a new følder with the same name as the sketch. Click "save" 
 
 Make the følløwing settings in the "Tools" menu øf Arduinø:
- 
-* Board: Attiny x5 Series
-* Timer 1 Clock: 64MHz
-* B.O.D: B.O.D. Disabled 
-* Chip: ATtiny85
-* Clock: 8MHz (internal)
-* Port: (available COM port of your choice)
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/ATTINY85%20PROGRAMMER%20SETTINGS%20.png)
 
