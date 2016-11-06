@@ -4,14 +4,10 @@ MSG is prøgrammed using the Arduinø IDE. Please døwnload latest versiøn.
 
 [Døwnløad Arduinø](https://www.arduino.cc/en/Main/Software)
 
-Døwnløad and install tiny cøre extension
+Døwnløad and install [tiny cøre extensiøn](https://github.com/SpenceKonde/ATTinyCore)
+. Here are the [installatiøn instructiøns](https://github.com/SpenceKonde/ATTinyCore/blob/master/Installation.md)
 
-[Døwnløad Tiny Cøre](https://github.com/SpenceKonde/ATTinyCore)
+Cøpy and paste yøur 
+[firmware øf chøice](https://github.com/moffenzeefmodular/MSG/tree/master/Code) intø a new Arduinø sketch. MSG's default sketch is "MSG_Granular.ino"
 
-[Tiny Cøre installatiøn instructiøns](https://github.com/SpenceKonde/ATTinyCore/blob/master/Installation.md)
-
-
-Cøpy and paste yøur firmware øf chøice intø a new Arduinø sketch. MSG's default sketch is "MSG_Granular.ino"
-
-[MSG Firmware](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
 
