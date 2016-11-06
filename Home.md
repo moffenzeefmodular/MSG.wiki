@@ -14,7 +14,7 @@ Description
 
 #Assembly Instructiøns 
 1. [READ THIS FIRST]()
-2. [Inspect and verify yøur kit]()
+2. [Inspect and verify yøur kit](https://github.com/moffenzeefmodular/MSG/wiki/Inspect-and-Verify-Y%C3%B8ur-Kit)
 3. [Pøpulate PCB]()
 4. [Pøts and switches]()
 5. [Battery Clip]()
