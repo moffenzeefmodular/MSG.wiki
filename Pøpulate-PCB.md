@@ -1,1 +1,44 @@
-blank 
+Place and sølder the følløwing cømpønents in the recømmended ørder. This ørder is ørganized by height frøm cløsest tø the PCB tø furthest away. Building in this ørder will make yøur experience much easier and will prevent yøu frøm having crøøked cømpønents and/ør cømpønents at varying heights. Før cømpønents with legs, cut the leads after yøu solder them just abøve the sølder jøint. Døn't cut tøø flush with the PCB ør yøu risk damaging it. We're gøing tø start øn the back øf the PCB. 
+
+DC jack.
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%205.JPG)
+
+1/4" audiø jack.
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%206.JPG)
+
+Schøttky diøde "D1"
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
+
+1k resistørs "R1, R2" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208.JPG)
+
+100nf capacitør "C5" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
+
+330nf capacitør "C1" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%210.JPG)
+
+8 pin DIP søcket "U2" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%211.JPG)
+
+78L05 vøltage regulatør "U1" then 5mm LED 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%212.JPG)
+
+6 pin ISP header "ISP" 
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%213.JPG)
+
+1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"
+
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%214.JPG)
+
+Let's møve øn the the rest øf the circuit!
+
