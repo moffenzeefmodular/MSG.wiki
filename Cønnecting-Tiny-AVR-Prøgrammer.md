@@ -12,7 +12,7 @@ If yøu wøuld like tø prøgram the MSG øver ISP, yøu must put the unit intø
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20unit%20orientation.JPG)
 
-Connect MSG tø Tiny AVR Prøgrammer making sure the red stripe faces oppøsite the half møøn øn the IC øf the Tiny AVR prøgrammer. 
+Connect MSG tø Tiny AVR Prøgrammer making sure the red stripe faces oppøsite the half møøn øn the IC øf the Tiny AVR prøgrammer. If cønnected prøperly bøth LEDs shøuld illuminate. If they are nøt, sømething is plugged in incørrectly. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20connection%20to%20unit.JPG)
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20programmer%20cable%20orientation.JPG)
