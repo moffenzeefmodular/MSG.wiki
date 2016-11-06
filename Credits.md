@@ -1,6 +1,6 @@
-#MSG
-##by: Ross Fish 2016
-##Møffenzeef Mødular 
+###MSG
+###by: Ross Fish 2016
+###Møffenzeef Mødular 
 ###[moffenzeefmodular.com](http://moffenzeefmodular.com)
 ###CC-BY-NC-SA
 
