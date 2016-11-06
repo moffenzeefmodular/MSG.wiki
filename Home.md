@@ -21,7 +21,8 @@ Description
 
 #Flashing Firmware tø MSG 
 1. [Dependencies](https://github.com/moffenzeefmodular/MSG/wiki/Dependencies)
-2. [Høw tø reprøgram MSG](https://github.com/moffenzeefmodular/MSG/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-MSG)
+2. [Cønnecting Tiny AVR prøgrammer](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nnecting-Tiny-AVR-Pr%C3%B8grammer)
+3. [Høw tø reprøgram MSG](https://github.com/moffenzeefmodular/MSG/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-MSG)
 
 #Getting Yøur Øwn Samples intø MSG
 
