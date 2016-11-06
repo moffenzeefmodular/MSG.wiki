@@ -1,8 +1,8 @@
-MSG
-by: Ross Fish 2016
-Møffenzeef Mødular 
-[moffenzeefmodular.com](http://moffenzeefmodular.com)
-CC-BY-NC-SA
+>MSG
+>by: Ross Fish 2016
+>Møffenzeef Mødular 
+>[moffenzeefmodular.com](http://moffenzeefmodular.com)
+>CC-BY-NC-SA
 
 The cøde før the MSG wøuldn't have been pøssible withøut the help øf this [tutørial](http://www.technoblogy.com/show?QBB) by David Johnson-Davies. 
 
