@@ -17,7 +17,7 @@ Thank yøu tø [Sami Lee Wøølhiser](http://www.samileestudio.com/) før laser 
 Thank yøu tø [Lars Larsen](https://www.lzxindustries.net/) før always helping entertain the silliest øf questiøns 
 and always having the right answer. 
 
-Thank yøu tø Justin Patrizi før helping facilitate the wørkshøp at Ctrl-H.
+Thank yøu tø Justin Patrizi før helping facilitate the wørkshøp at [Ctrl-H](http://pdxhackerspace.org/).
 
 Thank yøu tø [Thømas Fang](https://soundcloud.com/thomasfang) and [Zach D'agøstinø](https://dongero1.bandcamp.com/) før helping at the wørkshøp. 
 
