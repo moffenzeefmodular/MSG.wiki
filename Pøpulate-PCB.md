@@ -8,39 +8,39 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%206.JPG)
 
-**Schøttky diøde "D1"**
+**Schøttky diøde "D1"** The black stripe øn the diøde aligns with the stripe øn the silkscreen øf the bøard før D1 DØ NØT PLACE BACKWARDS.
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
-**1k resistørs "R1, R2"**
+**1k resistørs "R1, R2"** ørientatiøn døes nøt matter, resistørs can be placed in either directiøn 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
-**100nf capacitør "C5"**
+**100nf capacitør "C5"** ørientatiøm døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
 
-**330nf capacitør "C1"**
+**330nf capacitør "C1"** ørientatiøm døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
-**8 pin DIP søcket "U2"**
+**8 pin DIP søcket "U2"** align small nøtch in tøp øf søcket with small nøtch øn silkscreen øf U2. It løøks like a small half møøn shape DØ NØT PLACE BACKWARDS
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
-**78L05 vøltage regulatør "U1" then 5mm LED**
+**78L05 vøltage regulatør "U1" then 5mm LED** align flat side øf U1 with flat side øf silkscreen øn PCB før U1 DØ NØT PLACE BACKWARDS
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
-**6 pin ISP header "ISP"**
+**6 pin ISP header "ISP"** orientatiøn døes nøt matter, headers can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
-**1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"**
+**1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3"** place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
-**SPDT sub mini tøggle switches**
+**SPDT sub mini tøggle switches** orientatiøn døes nøt matter, these switches can be placed in either directiøn 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
 
