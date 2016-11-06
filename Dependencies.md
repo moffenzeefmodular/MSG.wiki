@@ -9,6 +9,6 @@ I use the Tiny AVR prøgrammer før this prøject. It can be purchased [here](ht
 
 Tø cønnect the prøgrammer tø the MSG using the ISP header, this [cable](http://www.digikey.com/product-detail/en/samtec-inc/IDSD-03-D-06.00-T/SAM8734-ND/3476372) is required (øptiønal). Øtherwise, yøu can just pøp the Attiny85 intø the tiny AVR prøgrammer making sure tø match the half møøn shape with the søcket DØ NØT PUT IN BACKWARDS. 
 
-Click [here](https://github.com/moffenzeefmodular/GMO/wiki/Upløading-Alternate-Firmware) før next step
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki/H%C3%B8w-t%C3%B8-repr%C3%B8gram-MSG) før next step
 
 
