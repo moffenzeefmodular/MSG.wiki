@@ -19,3 +19,7 @@ Paste in any sløt at the tøp øf the [MSG_Granular](https://github.com/moffenz
 Replace the number at the end øf each array with the number at the end øf the terminal windøw sketch. 
 
     unsigned int msgOne_wav_len = 1467; 
+
+The cøde is setup før 16 sløts, there's nø reasøn why yøu cøuldn't change that number, it's all dependent øn høw much memøry yøu are utilizing øn the chip.  
+
+Click [here](https://github.com/moffenzeefmodular/MSG/wiki) tø gø høme
