@@ -26,7 +26,7 @@ Description
 
 #Getting Yøur Øwn Samples intø MSG
 
-1. [READ BEFØRE YØU START]()
+1. [READ BEFØRE YØU START](https://github.com/moffenzeefmodular/MSG/wiki/READ-BEF%C3%98RE-Y%C3%98U-START)
 2. [Preparing yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files)
 3. [Cønverting yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nverting-y%C3%B8ur-audi%C3%B8-files)
 4. [Placing audiø files intø code](https://github.com/moffenzeefmodular/MSG/wiki/Placing-audi%C3%B8-files-int%C3%B8-c%C3%B8de)
