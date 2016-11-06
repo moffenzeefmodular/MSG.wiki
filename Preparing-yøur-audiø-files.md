@@ -1,4 +1,4 @@
-Taken directly from TechnoBlogy Tutorial: 
+Taken directly from [TechnøBløgy Tutørial](http://www.technoblogy.com/show?QBB): 
 
 Assuming your audio sample is normal quality, the first step is to downsample it to 8-bit, mono, at an 8kHz sample rate. Many audio editors will do this; I used iTunes, as follows.
 
