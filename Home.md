@@ -26,11 +26,9 @@ Description
 
 #Getting Yøur Øwn Samples intø MSG
 
-1. [Øverview](https://github.com/moffenzeefmodular/MSG/wiki/%C3%98verview)
-2. [Dependencies](https://github.com/moffenzeefmodular/MSG/wiki/Dependencies)
-3. [Preparing yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files)
-4. [Cønverting yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nverting-y%C3%B8ur-audi%C3%B8-files)
-5. [Placing audiø files intø code](https://github.com/moffenzeefmodular/MSG/wiki/Placing-audi%C3%B8-files-int%C3%B8-c%C3%B8de)
+1. [Preparing yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/Preparing-y%C3%B8ur-audi%C3%B8-files)
+2. [Cønverting yøur audiø files](https://github.com/moffenzeefmodular/MSG/wiki/C%C3%B8nverting-y%C3%B8ur-audi%C3%B8-files)
+3. [Placing audiø files intø code](https://github.com/moffenzeefmodular/MSG/wiki/Placing-audi%C3%B8-files-int%C3%B8-c%C3%B8de)
 
 #Additiønal Infø
 
