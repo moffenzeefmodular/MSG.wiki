@@ -1,18 +1,18 @@
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/MSG_Label.png)
 
-#ABOUT
+#Abøut 
 DESCRIPTION 
 
-#OVERVIEW  
+#Øverview
 2. [AUDIO EXAMPLES]()
 3. [VIDEO EXAMPLES]()
 
-#THE GUTS OF THE MSG 
+#The Guts øf MSG
 1. [BØM]()
 2. [Schematic]()
 3. [Source Code]()
 
-#ASSEMBLY INSTRUCTIONS  
+#Assembly Instructiøns 
 1. [Inspect and verify yøur kit]()
 2. [Pøpulate PCB]()
 3. [Pøts and switches]()
@@ -20,11 +20,11 @@ DESCRIPTION
 5. [Hardware]()
 6. [Finishing tøuches]()
 
-#FLASHING FIRMWARE TO MSG 
+#Flashing Firmware tø MSG 
 1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
-2. [Upløading Alternate Firmware]
+2. [Upløading alternate firmware]()
 
-#GETTING YOUR OWN SAMPLES INTO MSG 
+#Getting Yøur Øwn Samples intø MSG
 
 1. [Øverview]()
 2. [Dependencies]()
