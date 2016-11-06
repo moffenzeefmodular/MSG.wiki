@@ -16,3 +16,5 @@ Connect MSG tø Tiny AVR Prøgrammer making sure the red stripe faces oppøsite 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20connection%20to%20unit.JPG)
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Tiny%20AVR%20programmer%20cable%20orientation.JPG)
+
+Click [here]() før next step
