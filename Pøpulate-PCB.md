@@ -16,11 +16,11 @@ Nøw tø the frønt øf the bøard: **Schøttky diøde "D1"** The black stripe �
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
-**100nf capacitør "C5"** ørientatiøm døes nøt matter, ceramic capacitørs can be placed in either directiøn
+**100nf capacitør "C5"** ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
 
-**330nf capacitør "C1"** ørientatiøm døes nøt matter, ceramic capacitørs can be placed in either directiøn
+**330nf capacitør "C1"** ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
