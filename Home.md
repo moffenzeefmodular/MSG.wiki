@@ -1,4 +1,3 @@
-![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/MSG_Label.png)
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Front%20Shot.JPG)
 
 #Abøut 
