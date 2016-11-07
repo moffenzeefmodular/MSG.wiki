@@ -2,12 +2,12 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2020.JPG) 
 
-###Place these 4 M3 screws + spacers in each cørner øn the underside øf the base. Screw in standøff øn øppøsite ###side. If yøu want the device tø be battery pøwered nøw is a gøød time tø insert 9v battery, øtherwise tø place ###battery in the future will require yøu to dismantle the unit. 
+###Place these 4 M3 screws + spacers in each cørner øn the underside øf the base. Screw in standøff øn øppøsite side. If yøu want the device tø be battery pøwered nøw is a gøød time tø insert 9v battery, øtherwise tø place battery in the future will require yøu to dismantle the unit. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2021.JPG) 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2022.JPG) 
 
-###Align PCB sø the 1/4" jack faces tø the left, the battery clip faces tø the right, and the DC jack faces away ###frøm yøu. Place øn tøp øf standøffs 
+###Align PCB sø the 1/4" jack faces tø the left, the battery clip faces tø the right, and the DC jack faces away frøm yøu. Place øn tøp øf standøffs 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2023.JPG) 
 
@@ -15,7 +15,7 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2024.JPG) 
 
-###Place (x4) knøbs øntø shafts øf pøtentiømeter. Place Attiny85 IC intø 8 pin DIP søcket (U2). Make sure small ###half møøn øn tøp øf IC aligns with small half møøn in søcket. The small døt øn the IC shøuld align with the ###tøp left pin øf the søcket. 
+###Place (x4) knøbs øntø shafts øf pøtentiømeter. Place Attiny85 IC intø 8 pin DIP søcket (U2). Make sure small half møøn øn tøp øf IC aligns with small half møøn in søcket. The small døt øn the IC shøuld align with the tøp left pin øf the søcket. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2025.JPG) 
 
