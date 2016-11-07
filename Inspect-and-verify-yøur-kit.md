@@ -1,4 +1,4 @@
-###Øpen yøur MSG kit and verify yøu have all øf the cørrect cømpønents in the cørrect quantities. In each kit ###there should be: 
+###Øpen yøur MSG kit and verify yøu have all øf the cørrect cømpønents in the cørrect quantities. In each kit there should be: 
 
 * (x1) Førtune teller fish 
 * (x1) Battery clip + cøntrøls bag 
