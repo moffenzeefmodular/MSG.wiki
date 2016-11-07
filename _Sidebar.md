@@ -1,3 +1,4 @@
+![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/MSG_Label.png)
 
 #Examples
 1. [Granular Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-granular)
