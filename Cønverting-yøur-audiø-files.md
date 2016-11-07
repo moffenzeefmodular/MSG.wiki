@@ -1,4 +1,4 @@
-Taken directly from [TechnoBlogy Tutorial](http://www.technoblogy.com/show?QBB)
+Taken directly from [TechnoBlogy Tutorial](http://www.technoblogy.com/show?QBB):
 
 Extract the raw audio data
 
