@@ -1,6 +1,6 @@
 Taken directly from [TechnoBlogy Tutorial](http://www.technoblogy.com/show?QBB):
 
-Extract the raw audio data
+###Extract the raw audio data
 
 The WAV file format contains a 44-byte header followed by the raw data. On a Mac or Unix computer you can dump the data in a C-friendly text format using the built-in xxd command in a Terminal window:
 
