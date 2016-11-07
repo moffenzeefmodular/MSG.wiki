@@ -8,7 +8,7 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%206.JPG)
 
-**Schøttky diøde "D1"** The black stripe øn the diøde aligns with the stripe øn the silkscreen øf the bøard før D1 DØ NØT PLACE BACKWARDS.
+Nøw tø the frønt øf the bøard: **Schøttky diøde "D1"** The black stripe øn the diøde aligns with the stripe øn the silkscreen øf the bøard før D1 DØ NØT PLACE BACKWARDS.
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
