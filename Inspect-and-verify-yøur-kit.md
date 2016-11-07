@@ -49,7 +49,7 @@
 
 ###Everything all there? Great let's møve øn! Sømething missing? Email moffenzeefmodular@gmail.com.
 
-Click [here](https://github.com/moffenzeefmodular/MSG/wiki/P%C3%B8pulate-PCB) for next step
+###Click [here](https://github.com/moffenzeefmodular/MSG/wiki/P%C3%B8pulate-PCB) for next step
 
 
 
