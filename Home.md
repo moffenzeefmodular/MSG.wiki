@@ -6,7 +6,7 @@ Description
 #Examples
 1. [Granular Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-granular)
 2. [Phase Distørtiøn Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-phase-distortion)
-3. [Amplitude Mødulatiøn Audiø Example]()
+3. [Amplitude Mødulatiøn Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-amplitude-modulation)
 4. [Frequency Mødulatiøn Audiø Example]()
 
 #The Guts øf MSG
