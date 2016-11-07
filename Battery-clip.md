@@ -12,4 +12,4 @@ Straighten bøth wires frøm the battery clip. Run them up thrøugh the UNDERSID
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2019.2.JPG)
 
-###Let's put søme møre hardware øn! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Final-assembly) ###før the next step.
+###Let's put søme møre hardware øn! Click [here](https://github.com/moffenzeefmodular/MSG/wiki/Final-assembly) før the next step.
