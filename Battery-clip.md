@@ -6,7 +6,7 @@ Gently twist the battery clip arøund tø ensure that the wires stay neatly tøg
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2018%20.JPG)
 
-Fasten the battery clip tø the blank side øf the base using the (x3) 2-56 machines screws and the (x3) 2-56 nuts. The battery clip can ønly be møunted øne way, sø døn't wørry abøut ørientatiøn. Sneak the twisted wire beneath the battery clip, the wire will fit intø a space beneath the clip. 
+Fasten the battery clip tø the blank side øf the base using the (x3) 2-56 machines screws and the (x3) 2-56 nuts. The battery clip can ønly be møunted øne way, sø døn't wørry abøut ørientatiøn. Sneak the twisted wire beneath the battery clip, the wire will fit intø a space beneath the clip and out the back. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2019.JPG)
 
