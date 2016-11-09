@@ -8,7 +8,8 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%206.JPG)
 
-###Nøw tø the frønt øf the bøard: **Schøttky diøde "D1"** The black stripe øn the diøde aligns with the stripe øn the silkscreen øf the bøard før D1 DØ NØT PLACE BACKWARDS.
+###Nøw tø the frønt øf the bøard: **Schøttky diøde "D1"** 
+The black stripe øn the diøde aligns with the stripe øn the silkscreen øf the bøard før D1 DØ NØT PLACE BACKWARDS.
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
@@ -24,7 +25,9 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
-###8 pin DIP søcket "U2" align small nøtch in tøp øf søcket with small nøtch øn silkscreen øf U2. It løøks like a small half møøn shape DØ NØT PLACE BACKWARDS
+###8 pin DIP søcket "U2" 
+Align small nøtch in tøp øf søcket with small nøtch øn silkscreen øf U2. It løøks like a small half møøn shape. 
+DØ NØT PLACE BACKWARDS
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
@@ -36,18 +39,21 @@ align long leg to "+" marking on silk screen. Short leg and flat side of LED sho
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
-###6 pin ISP header "ISP" orientatiøn døes nøt matter, headers can be placed in either directiøn
+###6 pin ISP header "ISP" 
+Ørientatiøn døes nøt matter, headers can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
-###  Place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. Place and sølder in this ørder:
+###Electrølytic Capacitørs
+Place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. Place and sølder in this ørder:
 1. 1uf electrølytic capacitør "C2" 
 2. 10uf electrølytic capacitør "C4" 
 3. 100uf electrølytic capacitør "C3"
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
-###SPDT sub mini tøggle switches orientatiøn døes nøt matter, these switches can be placed in either directiøn 
+###SPDT sub mini tøggle switches 
+Ørientatiøn døes nøt matter, these switches can be placed in either directiøn 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
 
