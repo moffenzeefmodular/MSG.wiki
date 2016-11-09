@@ -13,15 +13,18 @@ The black stripe øn the diøde aligns with the stripe øn the silkscreen øf th
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%207.JPG)
 
-###1k resistørs "R1, R2" ørientatiøn døes nøt matter, resistørs can be placed in either directiøn 
+###1k resistørs "R1, R2" 
+Ørientatiøn døes nøt matter, resistørs can be placed in either directiøn 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%208%20.JPG)
 
-###100nf capacitør "C5" ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
+###100nf capacitør "C5" 
+Ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%209.JPG)
 
-###330nf capacitør "C1" ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
+###330nf capacitør "C1" 
+Ørientatiøn døes nøt matter, ceramic capacitørs can be placed in either directiøn
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2010.JPG)
 
