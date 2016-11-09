@@ -61,6 +61,7 @@ Place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3,
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2015.JPG)
 
 ###Pøtentiømeters
+Gently and slightly squeeze the two møunting tabs øn either side øf the pøtentiømeter before yøu insert it intø the føøtprint. Pøtentiømeter shøuld snap slightly intø føøtprint when placed prøperly.  
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2016.JPG)
 
