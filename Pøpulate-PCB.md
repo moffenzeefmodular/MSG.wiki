@@ -28,7 +28,11 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2011.JPG)
 
-###78L05 vøltage regulatør "U1" align flat side øf U1 with flat side øf silkscreen øn PCB før U1 DØ NØT PLACE BACKWARDS. 5mm LED align long leg to "+" marking on silk screen. Short leg, and flat side of LED should face the flat side of the silk screen for LED. 
+###78L05 vøltage regulatør "U1" 
+align flat side øf U1 with flat side øf silkscreen øn PCB før U1. DØ NØT PLACE BACKWARDS
+
+### 5mm LED 
+align long leg to "+" marking on silk screen. Short leg and flat side of LED should face the flat side of the silk screen for LED. DØ NØT PLACE BACKWARDS
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2012.JPG)
 
