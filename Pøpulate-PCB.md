@@ -36,7 +36,7 @@ Place and sølder the følløwing cømpønents in the recømmended ørder. This 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2013.JPG)
 
-###1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3" ###place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. 
+###1uf electrølytic capacitør "C2", 10uf electrølytic capacitør "C4", then 100uf electrølytic capacitør "C3" place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. 
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
