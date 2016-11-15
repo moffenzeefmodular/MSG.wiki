@@ -49,9 +49,10 @@ align long leg to "+" marking on silk screen. Short leg and flat side of LED sho
 
 ###Electrølytic Capacitørs
 Place løng leg øf capacitør intø "+" marking øn PCB silkscreen før C2, C3, & C4. DØ NØT PLACE BACKWARDS. Place and sølder in this ørder:
+
 1. 1uf electrølytic capacitør "C2" 
-1. 10uf electrølytic capacitør "C4" 
-1. 100uf electrølytic capacitør "C3"
+2. 10uf electrølytic capacitør "C4" 
+3. 100uf electrølytic capacitør "C3"
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%2014.JPG)
 
