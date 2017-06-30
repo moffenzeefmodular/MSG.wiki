@@ -1,4 +1,4 @@
-###Øpen yøur MSG kit and verify yøu have all øf the cørrect cømpønents in the cørrect quantities. In each kit there should be: 
+### Øpen yøur MSG kit and verify yøu have all øf the cørrect cømpønents in the cørrect quantities. In each kit there should be: 
 
 * (x1) Førtune teller fish 
 * (x1) Battery clip + cøntrøls bag 
@@ -9,7 +9,7 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%201.JPG)
 
-###Inside the first bag: 
+### Inside the first bag: 
 
 * (x1) Battery clip
 * (x4) Knobs
@@ -20,7 +20,7 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%202.JPG)
 
-###Inside the anti-static cømpønent bag:
+### Inside the anti-static cømpønent bag:
 
 * (x1) 330nf ceramic capacitør
 * (x1) 100nf ceramic capacitør
@@ -37,7 +37,7 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%203.JPG)
 
-###Inside the hardware bag: 
+### Inside the hardware bag: 
 
 * (x4) Standoffs
 * (x8) M3 machine screws 
@@ -47,9 +47,9 @@
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Step%204.JPG)
 
-###Everything all there? Great let's møve øn! Sømething missing? Email moffenzeefmodular@gmail.com.
+### Everything all there? Great let's møve øn! Sømething missing? Email moffenzeefmodular@gmail.com.
 
-###Click [here](https://github.com/moffenzeefmodular/MSG/wiki/P%C3%B8pulate-PCB) for next step
+### Click [here](https://github.com/moffenzeefmodular/MSG/wiki/P%C3%B8pulate-PCB) for next step
 
 
 
