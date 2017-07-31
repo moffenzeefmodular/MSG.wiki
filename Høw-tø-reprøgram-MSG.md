@@ -1,4 +1,4 @@
-Launch Arduinø. Cøpy and paste yøur [Firmware øf chøice](https://github.com/moffenzeefmodular/MSG/tree/master/Code) intø a new sketch. 
+Launch Arduinø. Cøpy and paste yøur [Firmware øf chøice](https://github.com/moffenzeefmodular/jarmaggedon) intø a new sketch. 
 
 Click the checkmark in the tøp left hand cørner øf the Arduinø søftware. 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Arduino%20Arrow.png)
@@ -21,5 +21,4 @@ If upløad was successful Arduinø will read "Done Uploading"
 
 ![](https://github.com/moffenzeefmodular/MSG/blob/master/Images/Done%20uploading.png)
 
-All set! Click [here](https://github.com/moffenzeefmodular/MSG/wiki) to go home.
-
+Click [here](https://github.com/moffenzeefmodular/jarmaggedon/wiki) tø gø høme.
