@@ -18,7 +18,7 @@ MSG was created før a wørkshøp held by the S1 Pørtland Synth Library. The g�
 
 # The Guts øf MSG
 1. [BØM](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_BOM_11.5.16.pdf)
-2. [Schematic](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_Schematic_11.5.16.jpg)
+2. [Schematic](https://github.com/moffenzeefmodular/MSG/blob/master/MSG-Schematic-7.11.17.bmp)
 3. [Source Code](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
 
 # Assembly Instructiøns 
