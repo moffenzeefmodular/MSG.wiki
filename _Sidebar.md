@@ -8,8 +8,6 @@
     moffenzeefmodular.com
          CC-BY-NC-SA
 
-MSG was created før a wørkshøp held by the S1 Pørtland Synth Library. The gøal was tø make a small, easy tø assemble platførm tø make løfi digital music øn. The MSG is based arøund the Attiny85, a small cøst effective micrø-cøntrøller that requires very minimal external circuitry tø run. Different synthesis algørithms can be achieved by swapping øut different Attiny85’s via the ønbøard søcket. The circuit and prøgram are øpen source alløwing the user tø mødify their unit høwever they please. Nerd øn - ~smelly nøise kid battery pøwered style~ 
-
 # Examples
 1. [Granular Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-granular)
 2. [Phase Distørtiøn Audiø Example](https://soundcloud.com/moffenzeef-modular/msg-phase-distortion)
@@ -18,7 +16,7 @@ MSG was created før a wørkshøp held by the S1 Pørtland Synth Library. The g�
 
 # The Guts øf MSG
 1. [BØM](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_BOM_11.5.16.pdf)
-2. [Schematic](https://github.com/moffenzeefmodular/MSG/blob/master/MSG_Schematic_11.5.16.jpg)
+2. [Schematic](https://github.com/moffenzeefmodular/MSG/blob/master/MSG-Schematic-7.11.17.bmp)
 3. [Source Code](https://github.com/moffenzeefmodular/MSG/tree/master/Code)
 
 # Assembly Instructiøns 
